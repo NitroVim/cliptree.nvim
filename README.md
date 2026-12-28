@@ -1,4 +1,4 @@
-# ClipTree.nvim
+# cliptree.nvim
 
 Filesystem-level file clipboard integration for Neovim file explorers. Copy files to the
 system clipboard from Neovim and paste files copied from your desktop file manager directly
