@@ -1,0 +1,1 @@
+# cliptree.nvim
